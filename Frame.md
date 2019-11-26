@@ -2,9 +2,9 @@ The frame if the a blank page that would only include the SideMenu and the heade
 
 ## Model
 ```Swift
-JustViews.SBAdmin.Frame { 
- let contentTitle: String
- let copyrigthText: String
+struct JustViews.SBAdmin.Frame { 
+    let contentTitle: String
+    let copyrigthText: String
 }
 ```
 
