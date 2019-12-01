@@ -14,5 +14,5 @@ The SideMenu is the menu for this template with all of its functionalities.
 
 ## Screenshot
 
-## Usage
+![Frame leaf file screenshot](https://raw.githubusercontent.com/wiki/TerrickMansur/JustViewsRes-SBAdmin/images/side_menu.png)
 
