@@ -1,11 +1,17 @@
-The frame if the a blank page that would only include the SideMenu and the header.
+The Table is the model you would use to display a set of data in a Table.
 
 ## Model
 ```Swift
-    public struct Frame: Codable {
-        let head: Head
-        let contentTitle: String
-        let copyrightText: String
+    public struct Table: Codable {
+
+        public let id: String
+        public let name: String
+        public let columns: [String]
+        public let rows: [Row]
+        public let actions: [IconedLink]
+
+        // MARK: Component
+        public var type: String = "table"
     }
 ```
 
