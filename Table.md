@@ -59,5 +59,8 @@ The Table is a model you would use to represent a set of data in a Table ü§ôüè
     }
 ```
 
-The code above ...
+The code above first retrieves the models or data we want to display with the `table`. In this example it is the model `Category`. Once retrieved, we map the `Categories` to the model `JustViews.SBAdmin.Row`. This model array can be used to render the `table`. Next we create the `table` model itself, `JustViews.SBAdmin.Table`. With this model you can define the table `id`, `name`, `columns`, you can set the `rows` define before (you need to align how your rows data with the columns), and actions. Each action is defined with a `JustViews.SBAdmin.IconedLink`. Important to note also is that the first data in your rows, will be used to identify what item you are running the action on, so make sure this is the id of the model. 
+
+
+
 
