@@ -16,7 +16,7 @@ The Table is a model you would use to represent a set of data in a Table ğŸ¤™ğŸ
 
 ## Screenshot
 
-![Frame leaf file screenshot](https://raw.githubusercontent.com/wiki/TerrickMansur/JustViewsRes-SBAdmin/images/frame.png)
+![Frame leaf file screenshot]()
 
 ## Usage
 
